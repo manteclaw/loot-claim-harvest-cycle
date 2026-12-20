@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+wallet.json
+*-wallet.json
+key.json
+*.key
+claim-cycle-log.jsonl
+claim-cycle-state.json
